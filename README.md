@@ -11,6 +11,20 @@ No debe recolectar datos personales reales.
 No debe usarse para campañas reales.
 No debe utilizarse para señalar personas, organizaciones o entidades.
 
+## Reglas del ciudadano
+-no usar datos reales 
+-no usar cedulas 
+-no usar imformación sensible 
+-no usar candidatos reales
+-no presentar datos como oficiales o reales
+
+## Este proyecto es únicamente académico.
+
+No corresponde a una elección real.
+No debe recolectar datos personales reales.
+No debe usarse para campañas reales.
+No debe utilizarse para señalar personas, organizaciones o entidades.
+
 ## Herramientas
 
 - GitHub
