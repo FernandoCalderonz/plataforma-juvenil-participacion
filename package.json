@@ -17,6 +17,8 @@
   "bugs": {
     "url": "https://github.com/FernandoCalderonz/plataforma-juvenil-participacion/issues"
   },
-  "homepage": "https://github.com/FernandoCalderonz/plataforma-juvenil-participacion#readme"
+  "homepage": "https://github.com/FernandoCalderonz/plataforma-juvenil-participacion#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
-  
